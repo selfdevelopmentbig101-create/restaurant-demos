@@ -24,9 +24,9 @@ window.__restaurantDemoStore = (()=>{ const memory = new Map(); const temporary 
 document.addEventListener('click', e=>{const a=e.target.closest && e.target.closest('a[href="#demo-action"]');if(a){e.preventDefault();e.stopImmediatePropagation();alert('Demo: no request was sent. / Демо: заявка не отправлена. / Demo: buyurtma yuborilmadi.');}},true);
 </script>
 <meta name="robots" content="noindex,nofollow">
-<style>#portfolio-demo-label{position:fixed;bottom:8px;left:8px;max-width:calc(100vw - 16px);z-index:2147483647;background:#131313;color:#fff;padding:5px 9px;font:11px/1.4 Arial,sans-serif;border-radius:8px;pointer-events:none;opacity:.95}@media print{#portfolio-demo-label{position:static;background:#fff;color:#111;opacity:1;border:1px solid #777;display:block;margin:3px;padding:3px}}</style>
+<style>#portfolio-demo-label{position:sticky;top:0;z-index:55;display:flex;align-items:center;justify-content:center;height:24px;box-sizing:border-box;background:#171717;color:#eee;font:11px/1.25 Arial,sans-serif;letter-spacing:.015em;text-align:center;padding:2px 6px;margin:0}#root header.fixed.top-0,#root header.sticky.top-0,#root .sticky.top-0.print\:hidden{top:24px}@media print{#portfolio-demo-label{position:static;height:auto;background:#fff;color:#111;display:block;border-bottom:1px solid #999;padding:3px;margin:0 0 4px}#root header.fixed.top-0,#root header.sticky.top-0,#root .sticky.top-0.print\:hidden{top:0}}</style>
 </head>
   <body>
-    <div id="root"></div><aside id="portfolio-demo-label">DEMO · Rasmiy sayt emas / Неофициальная демоверсия · Use sample details only</aside>
+    <aside id="portfolio-demo-label" role="note">Rasmiy sayt emas &nbsp;·&nbsp; Неофициальный дизайн-концепт</aside><div id="root"></div>
   </body>
 </html>
