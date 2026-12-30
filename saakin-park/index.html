@@ -24,9 +24,9 @@ window.__restaurantDemoStore = (()=>{ const memory = new Map(); const temporary 
 document.addEventListener('click', e=>{const a=e.target.closest && e.target.closest('a[href="#demo-action"]');if(a){e.preventDefault();e.stopImmediatePropagation();alert('Demo: no request was sent. / Демо: заявка не отправлена. / Demo: buyurtma yuborilmadi.');}},true);
 </script>
 <meta name="robots" content="noindex,nofollow">
-<style>#portfolio-demo-label{position:sticky;top:0;z-index:55;display:flex;align-items:center;justify-content:center;height:24px;box-sizing:border-box;background:#171717;color:#eee;font:11px/1.25 Arial,sans-serif;letter-spacing:.015em;text-align:center;padding:2px 6px;margin:0}#root header.fixed.top-0,#root header.sticky.top-0,#root .sticky.top-0.print\:hidden{top:24px}@media print{#portfolio-demo-label{position:static;height:auto;background:#fff;color:#111;display:block;border-bottom:1px solid #999;padding:3px;margin:0 0 4px}#root header.fixed.top-0,#root header.sticky.top-0,#root .sticky.top-0.print\:hidden{top:0}}</style>
+
 </head>
   <body>
-    <aside id="portfolio-demo-label" role="note">Rasmiy sayt emas &nbsp;·&nbsp; Неофициальный дизайн-концепт</aside><div id="root"></div>
+    <div id="root"></div>
   </body>
 </html>
