@@ -1,0 +1,19 @@
+
+/* Atmospheric night layer shared by the restaurant portfolio. No effect on QR/order views. */
+.rc-time-toggle{display:inline-flex;align-items:center;justify-content:center;flex:none;width:36px;height:36px;padding:0;box-sizing:border-box;border:1px solid rgba(245,242,213,.23);border-radius:50%;background:rgba(18,26,26,.44);color:#f0e8c9;cursor:pointer;backdrop-filter:blur(8px);transition:background .2s,border-color .2s,color .2s}
+.rc-time-toggle:hover{background:rgba(70,87,70,.56);border-color:rgba(233,222,171,.65)}.rc-time-toggle:focus-visible{outline:2px solid #e1d38d;outline-offset:3px}
+.rc-time-toggle svg{width:18px;height:18px;display:block;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}.rc-time-toggle .rc-sun{display:none}
+html[data-rc-time="night"] .rc-time-toggle .rc-sun{display:block}html[data-rc-time="night"] .rc-time-toggle .rc-moon{display:none}
+html[data-rc-time="night"] .rc-time-toggle{background:rgba(227,217,167,.12);color:#f5e7a5;border-color:rgba(227,217,167,.42)}
+#rc-night-veil,#rc-night-fireflies{position:fixed;inset:0;pointer-events:none;width:100%;height:100%;display:none;contain:strict}
+#rc-night-veil{z-index:24;background:radial-gradient(ellipse at 86% 0%,rgba(110,157,192,.09),transparent 40%),radial-gradient(ellipse at 0 100%,rgba(10,48,46,.09),transparent 50%),linear-gradient(170deg,rgba(3,10,23,.15),rgba(2,13,19,.21));}
+#rc-night-fireflies{z-index:25}
+html[data-rc-time="night"] #rc-night-veil,html[data-rc-time="night"] #rc-night-fireflies{display:block}
+html[data-rc-route="transaction"] #rc-night-veil,html[data-rc-route="transaction"] #rc-night-fireflies{display:none!important}
+@media(min-width:1024px) and (max-width:1250px){header nav[aria-label="Primary"]:has(.rc-time-toggle){gap:12px}.rc-time-toggle{width:32px;height:32px}}
+@media(max-width:450px){.rc-time-toggle{width:33px;height:33px}.rc-time-toggle svg{width:17px;height:17px}}
+@media(max-width:340px){.rc-time-toggle{width:30px;height:30px}}
+@media print{#rc-night-veil,#rc-night-fireflies,.rc-time-toggle{display:none!important}}
+@media(prefers-reduced-motion:reduce){.rc-time-toggle{transition:none}}
+
+@media(max-width:360px){header:has(.rc-time-toggle)>div:first-child{gap:4px;padding-inline:8px}header:has(.rc-time-toggle)>div:first-child>a{gap:5px;min-width:0;flex-shrink:1}header:has(.rc-time-toggle)>div:first-child>a>span,header:has(.rc-time-toggle)>div:first-child>a>span>span{font-size:1rem;white-space:nowrap}header:has(.rc-time-toggle)>div:first-child>a img{width:26px;height:26px;flex-shrink:0}header:has(.rc-time-toggle) div.lg\:hidden:has(.rc-time-toggle){gap:4px}header:has(.rc-time-toggle) [aria-label="Language"] button{padding-inline:5px;font-size:10px}header:has(.rc-time-toggle) button[aria-controls="mobile-menu"]{padding-inline:7px;font-size:11px}}
