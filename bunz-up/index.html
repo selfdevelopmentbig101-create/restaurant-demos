@@ -12,7 +12,7 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/restaurant-demos/bunz-up/assets/index-BGOxNB9F.js"></script>
+    <script type="module" crossorigin src="/restaurant-demos/bunz-up/assets/index-BGOxNB9F.js?reels=2"></script>
     <link rel="stylesheet" crossorigin href="/restaurant-demos/bunz-up/assets/index-DDD868u2.css">
   <script>
 window.__restaurantDemoStore = (()=>{ const memory = new Map(); const temporary = k=>/bookings|table_orders/.test(k); return {getItem(k){return temporary(k)?(memory.get(k)||null):localStorage.getItem(k)},setItem(k,v){if(temporary(k))memory.set(k,v);else localStorage.setItem(k,v)}}})();
@@ -23,5 +23,6 @@ document.addEventListener('click', e=>{const a=e.target.closest && e.target.clos
 <link rel="stylesheet" href="../restaurant-night.css?v=1"></head>
   <body>
     <div id="root"></div>
-  <script defer src="../restaurant-night.js?v=1"></script></body>
+  <script defer src="../restaurant-night.js?v=1"></script><script defer src="../reel-autoplay.js?v=2" data-clips=""></script>
+</body>
 </html>
